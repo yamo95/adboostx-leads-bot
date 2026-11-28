@@ -2,6 +2,31 @@
   "format": 1,
   "runs": [
     {
+      "path": "publisher-desk-7a68/runs/46196643361-1.json",
+      "summary": {
+        "created_at": "2026-11-28T22:27:15+00:00",
+        "run_id": "46196643361",
+        "seed_pool": 24,
+        "seeds_scanned": 12,
+        "sites_checked": 13,
+        "pages_opened": 68,
+        "contact_evidence_records": 23,
+        "published_messaging_routes": 9,
+        "relevant_sites": 8,
+        "access_states": {
+          "robots_denied_or_unavailable": 3,
+          "ok": 68,
+          "http_404": 21,
+          "cross_site_redirect": 3,
+          "http_403": 1,
+          "http_429": 1
+        },
+        "status": "LIVE_SCAN_COMPLETE",
+        "mode": "keyless_bounded_snapshot",
+        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
+      }
+    },
+    {
       "path": "publisher-desk-7a68/runs/46162583399-1.json",
       "summary": {
         "created_at": "2026-11-28T15:58:44+00:00",
@@ -1444,32 +1469,8 @@
         "mode": "keyless_bounded_snapshot",
         "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
       }
-    },
-    {
-      "path": "publisher-desk-7a68/runs/40085571588-1.json",
-      "summary": {
-        "created_at": "2026-10-24T10:22:27+00:00",
-        "run_id": "40085571588",
-        "seed_pool": 24,
-        "seeds_scanned": 12,
-        "sites_checked": 14,
-        "pages_opened": 60,
-        "contact_evidence_records": 30,
-        "published_messaging_routes": 10,
-        "relevant_sites": 8,
-        "access_states": {
-          "ok": 60,
-          "http_404": 22,
-          "cross_site_redirect": 5,
-          "http_403": 5,
-          "robots_denied_or_unavailable": 1
-        },
-        "status": "LIVE_SCAN_COMPLETE",
-        "mode": "keyless_bounded_snapshot",
-        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
-      }
     }
   ],
-  "updated_at": "2026-11-28T15:58:47+00:00",
+  "updated_at": "2026-11-28T22:27:18+00:00",
   "note": "Encrypted snapshots; private viewer required. Deleting an index entry does not erase Git history."
 }
