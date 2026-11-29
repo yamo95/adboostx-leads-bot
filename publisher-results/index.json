@@ -2,6 +2,40 @@
   "format": 1,
   "runs": [
     {
+      "path": "publisher-results/runs/46317689707-1.json",
+      "summary": {
+        "created_at": "2026-11-29T22:27:09+00:00",
+        "run_id": "46317689707",
+        "seed_pool": 24,
+        "seeds_scanned": 12,
+        "sites_checked": 20,
+        "pages_opened": 72,
+        "contact_evidence_records": 29,
+        "published_messaging_routes": 10,
+        "relevant_sites": 12,
+        "access_states": {
+          "robots_denied_or_unavailable": 3,
+          "ok": 72,
+          "http_404": 66,
+          "cross_site_redirect": 6,
+          "http_403": 1,
+          "http_429": 1
+        },
+        "status": "LIVE_SCAN_COMPLETE",
+        "mode": "keyless_bounded_snapshot",
+        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent.",
+        "messaging_routes_on_relevant_sites": 10,
+        "messaging_by_channel": {
+          "telegram": 8,
+          "whatsapp": 2
+        },
+        "discovery_api_attempts": 2,
+        "discovery_api_successes": 2,
+        "discovery_candidates": 6,
+        "parsing": "audited_v11_core"
+      }
+    },
+    {
       "path": "publisher-results/runs/46281813763-1.json",
       "summary": {
         "created_at": "2026-11-29T16:10:56+00:00",
@@ -1804,39 +1838,8 @@
         "discovery_candidates": 6,
         "parsing": "audited_v11_core"
       }
-    },
-    {
-      "path": "publisher-results/runs/42662769150-1.json",
-      "summary": {
-        "created_at": "2026-11-09T17:22:58+00:00",
-        "run_id": "42662769150",
-        "seed_pool": 1282,
-        "seeds_scanned": 240,
-        "sites_checked": 245,
-        "pages_opened": 779,
-        "contact_evidence_records": 109,
-        "published_messaging_routes": 1,
-        "relevant_sites": 84,
-        "access_states": {
-          "ok": 779,
-          "http_404": 707,
-          "http_500": 5,
-          "robots_denied_or_unavailable": 40,
-          "http_403": 12,
-          "ServerDisconnectedError": 1,
-          "cross_site_redirect": 8,
-          "TimeoutError": 1,
-          "too_large": 3,
-          "ClientResponseError": 5,
-          "http_503": 7,
-          "http_429": 2
-        },
-        "status": "LIVE_SCAN_COMPLETE",
-        "mode": "keyless_bounded_snapshot",
-        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
-      }
     }
   ],
-  "updated_at": "2026-11-29T16:11:00+00:00",
+  "updated_at": "2026-11-29T22:27:12+00:00",
   "note": "Encrypted snapshots; private viewer required. Deleting an index entry does not erase Git history."
 }
