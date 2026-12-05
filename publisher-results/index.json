@@ -2,6 +2,33 @@
   "format": 1,
   "runs": [
     {
+      "path": "publisher-results/runs/47540331038-1.json",
+      "summary": {
+        "created_at": "2026-12-05T16:15:53+00:00",
+        "run_id": "47540331038",
+        "seed_pool": 1299,
+        "seeds_scanned": 240,
+        "sites_checked": 250,
+        "pages_opened": 644,
+        "contact_evidence_records": 146,
+        "published_messaging_routes": 25,
+        "relevant_sites": 60,
+        "access_states": {
+          "robots_denied_or_unavailable": 52,
+          "ok": 644,
+          "http_404": 782,
+          "cross_site_redirect": 30,
+          "too_large": 4,
+          "http_403": 16,
+          "http_500": 2,
+          "TimeoutError": 4
+        },
+        "status": "LIVE_SCAN_COMPLETE",
+        "mode": "keyless_bounded_snapshot",
+        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
+      }
+    },
+    {
       "path": "publisher-results/runs/47539389182-1.json",
       "summary": {
         "created_at": "2026-12-05T16:01:40+00:00",
@@ -1821,35 +1848,8 @@
         "discovery_candidates": 6,
         "parsing": "audited_v11_core"
       }
-    },
-    {
-      "path": "publisher-results/runs/43316875982-1.json",
-      "summary": {
-        "created_at": "2026-11-12T22:14:40+00:00",
-        "run_id": "43316875982",
-        "seed_pool": 1271,
-        "seeds_scanned": 240,
-        "sites_checked": 252,
-        "pages_opened": 687,
-        "contact_evidence_records": 135,
-        "published_messaging_routes": 7,
-        "relevant_sites": 110,
-        "access_states": {
-          "robots_denied_or_unavailable": 72,
-          "ok": 687,
-          "http_403": 8,
-          "http_404": 643,
-          "cross_site_redirect": 31,
-          "too_large": 1,
-          "ValueError": 2,
-          "TimeoutError": 1
-        },
-        "status": "LIVE_SCAN_COMPLETE",
-        "mode": "keyless_bounded_snapshot",
-        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
-      }
     }
   ],
-  "updated_at": "2026-12-05T16:01:44+00:00",
+  "updated_at": "2026-12-05T16:15:56+00:00",
   "note": "Encrypted snapshots; private viewer required. Deleting an index entry does not erase Git history."
 }
