@@ -2,6 +2,38 @@
   "format": 1,
   "runs": [
     {
+      "path": "publisher-results/runs/50380926709-1.json",
+      "summary": {
+        "created_at": "2026-12-18T20:28:57+00:00",
+        "run_id": "50380926709",
+        "seed_pool": 1308,
+        "seeds_scanned": 240,
+        "sites_checked": 252,
+        "pages_opened": 766,
+        "contact_evidence_records": 88,
+        "published_messaging_routes": 4,
+        "relevant_sites": 78,
+        "access_states": {
+          "robots_denied_or_unavailable": 51,
+          "http_403": 30,
+          "ok": 766,
+          "too_large": 3,
+          "http_404": 707,
+          "http_429": 4,
+          "cross_site_redirect": 19,
+          "ClientResponseError": 1,
+          "http_426": 3,
+          "http_500": 4,
+          "http_504": 1,
+          "TimeoutError": 1,
+          "http_503": 1
+        },
+        "status": "LIVE_SCAN_COMPLETE",
+        "mode": "keyless_bounded_snapshot",
+        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
+      }
+    },
+    {
       "path": "publisher-results/runs/50379546140-1.json",
       "summary": {
         "created_at": "2026-12-18T20:16:30+00:00",
@@ -1840,40 +1872,8 @@
         "mode": "keyless_bounded_snapshot",
         "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
       }
-    },
-    {
-      "path": "publisher-results/runs/45071956592-1.json",
-      "summary": {
-        "created_at": "2026-11-22T21:26:23+00:00",
-        "run_id": "45071956592",
-        "seed_pool": 24,
-        "seeds_scanned": 12,
-        "sites_checked": 19,
-        "pages_opened": 55,
-        "contact_evidence_records": 18,
-        "published_messaging_routes": 3,
-        "relevant_sites": 6,
-        "access_states": {
-          "ok": 55,
-          "http_404": 64,
-          "too_large": 1,
-          "robots_denied_or_unavailable": 5,
-          "cross_site_redirect": 3
-        },
-        "status": "LIVE_SCAN_COMPLETE",
-        "mode": "keyless_bounded_snapshot",
-        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent.",
-        "messaging_routes_on_relevant_sites": 1,
-        "messaging_by_channel": {
-          "telegram": 1
-        },
-        "discovery_api_attempts": 2,
-        "discovery_api_successes": 2,
-        "discovery_candidates": 6,
-        "parsing": "audited_v11_core"
-      }
     }
   ],
-  "updated_at": "2026-12-18T20:16:33+00:00",
+  "updated_at": "2026-12-18T20:29:00+00:00",
   "note": "Encrypted snapshots; private viewer required. Deleting an index entry does not erase Git history."
 }
