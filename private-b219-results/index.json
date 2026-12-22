@@ -2,6 +2,37 @@
   "format": 1,
   "runs": [
     {
+      "path": "private-b219-results/runs/51171784347-1.json",
+      "summary": {
+        "created_at": "2026-12-22T21:22:01+00:00",
+        "run_id": "51171784347",
+        "seed_pool": 1296,
+        "seeds_scanned": 240,
+        "sites_checked": 252,
+        "pages_opened": 652,
+        "contact_evidence_records": 150,
+        "published_messaging_routes": 13,
+        "relevant_sites": 98,
+        "access_states": {
+          "robots_denied_or_unavailable": 119,
+          "ok": 652,
+          "http_404": 420,
+          "http_403": 14,
+          "ValueError": 1,
+          "cross_site_redirect": 56,
+          "http_502": 1,
+          "http_410": 5,
+          "TimeoutError": 4,
+          "http_400": 3,
+          "http_500": 7,
+          "too_large": 1
+        },
+        "status": "LIVE_SCAN_COMPLETE",
+        "mode": "keyless_bounded_snapshot",
+        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
+      }
+    },
+    {
       "path": "private-b219-results/runs/51087270700-1.json",
       "summary": {
         "created_at": "2026-12-22T14:56:23+00:00",
@@ -1724,38 +1755,9 @@
         "mode": "keyless_bounded_snapshot",
         "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
       }
-    },
-    {
-      "path": "private-b219-results/runs/42408759173-1.json",
-      "summary": {
-        "created_at": "2026-11-07T20:05:03+00:00",
-        "run_id": "42408759173",
-        "seed_pool": 1281,
-        "seeds_scanned": 240,
-        "sites_checked": 252,
-        "pages_opened": 628,
-        "contact_evidence_records": 133,
-        "published_messaging_routes": 22,
-        "relevant_sites": 45,
-        "access_states": {
-          "robots_denied_or_unavailable": 50,
-          "cross_site_redirect": 39,
-          "ok": 628,
-          "http_404": 771,
-          "http_503": 1,
-          "TimeoutError": 8,
-          "http_403": 16,
-          "too_large": 5,
-          "http_410": 5,
-          "http_467": 1
-        },
-        "status": "LIVE_SCAN_COMPLETE",
-        "mode": "keyless_bounded_snapshot",
-        "notice": "Published routes are not verified accounts, authority, consent or AdMaven approval. No outreach was sent."
-      }
     }
   ],
-  "updated_at": "2026-12-22T14:56:31+00:00",
+  "updated_at": "2026-12-22T21:22:08+00:00",
   "key_id": "b219c932768c4a5e52dda6bec834872f899811fe5142b0cd34f4f113afadf29b",
   "note": "Encrypted operator snapshots. Private access file required. Git history persists."
 }
